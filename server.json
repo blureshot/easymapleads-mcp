@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.blureshot/easymapleads-mcp",
+  "title": "EasyMapLeads Local Business Data",
+  "description": "Estimate public Google Maps business coverage by location and explore local datasets.",
+  "version": "1.0.0",
+  "websiteUrl": "https://easymapleads.com/mcp/",
+  "icons": [
+    {
+      "src": "https://easymapleads.com/static/images/favicon.svg",
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://easymapleads.com/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/blureshot/easymapleads-mcp",
+    "source": "github"
+  }
+}
