@@ -1,5 +1,7 @@
 # EasyMapLeads Local Business Data
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-blureshot-easymapleads-mcp-ff947b64/badge.svg)](https://www.tensorblock.co/mcp/servers/github-blureshot-easymapleads-mcp-ff947b64)
+
 Estimate public Google Maps business coverage by location and explore local datasets. The hosted tools are read-only and require no API key. The server allows 60 requests per minute per IP.
 
 [Documentation](https://easymapleads.com/mcp/) | [Server card](https://easymapleads.com/.well-known/mcp/server-card.json)
